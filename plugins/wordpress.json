@@ -1,0 +1,35 @@
+{
+  "package": "wordpress",
+  "name": "WordPress",
+  "summary": "Draft and publish posts and pages, upload featured images, manage users and find categories and tags. Sync articles by modification date.",
+  "category": "content",
+  "kind": "plugin",
+  "repository": "wormation/plugin-wordpress",
+  "repositoryId": 1499876115,
+  "tested": {
+    "tag": "v1.0.0",
+    "bundleSha256": "d843f061acae0fc82cb2f874ed3da7dd028f1cde4d52ef925b7cd25d6b363bb9",
+    "wormation": "0.71.0",
+    "date": "2026-12-27"
+  },
+  "screenshots": [
+    {
+      "sha256": "5495afb7fdb6f6e7287277d961be967fa3dc9c18d3ae56aa12a87ddb976f11bc",
+      "thumbnailSha256": "2a38c769d4585095f90d0a78cbfe4b3de5ca827be87f5a1f9ec75048fd93d030",
+      "width": 1600,
+      "height": 1000,
+      "alt": "The WordPress node searches posts on the Riverside Journal connection. Four matching articles pass to Edit Fields.",
+      "caption": "Find published articles by search term",
+      "release": "v1.0.0"
+    },
+    {
+      "sha256": "4436d53ac2f3e45e9d7c57b42c8659489688d8590f9cded48584e1205cadd2cc",
+      "thumbnailSha256": "4d04a2212586e3d57250ab995aa1bdc54dc082cf6d9a26c2dfba61bbe5e399f6",
+      "width": 1600,
+      "height": 1000,
+      "alt": "The completed River guide index flow shows four rows with the WordPress post ID, publication status and title.",
+      "caption": "Keep the ID, status and title for each article",
+      "release": "v1.0.0"
+    }
+  ]
+}

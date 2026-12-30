@@ -1,0 +1,44 @@
+{
+  "package": "adobe-commerce",
+  "name": "Adobe Commerce",
+  "summary": "Manage products, categories, customers, orders, invoices and shipments in Magento Open Source, Mage-OS and Adobe Commerce.",
+  "category": "commerce",
+  "kind": "plugin",
+  "repository": "wormation/plugin-adobe-commerce",
+  "repositoryId": 1497071395,
+  "tested": {
+    "tag": "v4.1.0",
+    "bundleSha256": "d963f545730a31ea63f8a91701f0f5c362523b6024153d0b963fee0771acd1cb",
+    "wormation": "0.78.0",
+    "date": "2026-12-29"
+  },
+  "screenshots": [
+    {
+      "sha256": "23f6fef01e53d59b23fda6ee2f1d3141974c0d66f6fb2e25fc8dd0c3f4be08c6",
+      "thumbnailSha256": "11bb9cf9f5e0aa47745b8a64e49f4a02d2e83b4e42e80245e6e6e9745e681967",
+      "width": 1800,
+      "height": 1080,
+      "alt": "Adobe Commerce nodes in the palette and a completed Products flow showing 12 products sorted by price",
+      "caption": "Read three pages and keep SKU, name and price",
+      "release": "v4.0.1"
+    },
+    {
+      "sha256": "f6a2f0b7f9c326469f41ef6f0435dc4a6eac586e779645cd56ca4b3d752c7d66",
+      "thumbnailSha256": "8b28cb5be20534ba813b06ef4faf70bb383f97c87e4ce9f64043eafd5e82bc2a",
+      "width": 1600,
+      "height": 1220,
+      "alt": "Expanded Products node with page size, maximum items and the response fields used in the example",
+      "caption": "Limit a catalog search and choose the fields to return",
+      "release": "v4.0.1"
+    },
+    {
+      "sha256": "48fd8f19ecf3e1d00e4931ef869f86927f9f930df1e78cf9c9dbddf1e55bbb16",
+      "thumbnailSha256": "26ff867a387c45d23ae933af2f8df92a44fd01a6dee4af44c85dbb4066a41921",
+      "width": 1600,
+      "height": 1180,
+      "alt": "Adobe Commerce Products with the SKU picker showing the six products on page two",
+      "caption": "Choose a product by name and save its SKU",
+      "release": "v4.0.1"
+    }
+  ]
+}

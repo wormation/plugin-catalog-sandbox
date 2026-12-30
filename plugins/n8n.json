@@ -1,0 +1,44 @@
+{
+  "package": "n8n",
+  "name": "n8n",
+  "summary": "Manage n8n workflows, investigate failed executions and update data tables. Some administrative actions require a paid n8n license.",
+  "category": "productivity",
+  "kind": "plugin",
+  "repository": "wormation/plugin-n8n",
+  "repositoryId": 1511321102,
+  "tested": {
+    "tag": "v1.0.0",
+    "bundleSha256": "ca442beb7b38ff6985c5f0910d287d9f4f1aa633c20fbe45b3935658fe1fae4c",
+    "wormation": "0.71.0",
+    "date": "2026-12-27"
+  },
+  "screenshots": [
+    {
+      "sha256": "15cb3e37770845433c1ab1ad8d9f556d02bdd6af72c944ac0c423402c0311363",
+      "thumbnailSha256": "4a3ee7ffe303e1131e7aa233d6e4f36e91edd3943770c8a89d2e0079d3a19995",
+      "width": 1600,
+      "height": 1050,
+      "alt": "A completed n8n workflow list shows five workflow names, active flags and trigger counts in the output table",
+      "caption": "Summarize five workflows across three pages",
+      "release": "v1.0.0"
+    },
+    {
+      "sha256": "c1136c106abb88da49b4b4005b4eb0b16a4e1cfcd17edd07e0efe81d33cea47f",
+      "thumbnailSha256": "49ca8abc797bcc78039ef1ab2066a376a8fc17e0d648cc7031a968f2a7ea132c",
+      "width": 1600,
+      "height": 1050,
+      "alt": "Node type policy draft with a deny rule in Rules and guidance on selectors and actions below the array",
+      "caption": "Review the JSON for a node policy before confirming a licensed change",
+      "release": "v1.0.0"
+    },
+    {
+      "sha256": "fc427687fef61ad0239d7c3a56aee0ce09d14f3d5ad964b321af4bcbb5f22926",
+      "thumbnailSha256": "dd25cb621bb9ca26f33d29eeeb4d8ce23345ebd9de7aaa59e140d3054f076d84",
+      "width": 1600,
+      "height": 1050,
+      "alt": "Set project limit draft with a separate Project ID and JSON examples for a daily cap and an existing policy",
+      "caption": "Choose a project limit or reference an existing policy on licensed n8n instances",
+      "release": "v1.0.0"
+    }
+  ]
+}
